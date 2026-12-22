@@ -848,8 +848,8 @@ export const journey = {
         {
             role: "Junior Software Developer",
             company: "UNIT4",
-            date: "09/2022 - 12/2022",
-            description: <p className='text-xl mb-2 text-justify mb-1'>Developed a user-friendly web application for a transport company to streamline its operations. Designed a clean and intuitive UI with React, enabling seamless management of company resources like inventory and deliveries. Built a robust REST API using .NET, integrated with a MongoDB database, to ensure efficient data handling and scalability.</p>,
+            date: "09/2022 - 12/2023",
+            description: <p className='text-xl mb-2 text-justify mb-1'>Developed and maintained full stack applications for a transport management platform, enabling inventory control, delivery tracking and operational workflows. Led Scrum ceremonies within a consultancy environment and rapidly onboarded to new technologies, learning and delivering features in React within one week to meet project demands. Contributed to backend services, database integrations and cloud-based CI/CD pipelines within the Azure ecosystem to ensure reliable and efficient releases.</p>,
             technologies: [
                 techList.csharpxl,
                 techList.javascriptxl,
@@ -863,8 +863,8 @@ export const journey = {
         {
             role: "Junior Software Developer",
             company: "MedicineOne",
-            date: "01/2022 - 05/2022",
-            description: <p className='text-xl mb-2 text-justify mb-1'>Created a new infirmary window interface for the M1, a flagship software used by hospitals, clinics and health centers to manage patient records, medical procedures and financial operations. Developed the interface using Windows Forms and implemented a REST API with .NET to ensure smooth functionality and integration with the existing system.</p>,
+            date: "01/2022 - 09/2022",
+            description: <p className='text-xl mb-2 text-justify mb-1'>Developed and maintained desktop application modules for healthcare software used by hospitals and clinics, contributing to new features aligned with strict UI/UX and domain requirements. Implemented backend logic and data integrations using .NET and relational databases to support reliable clinical and operational workflows. Contributed to cloud-based infrastructure and deployment processes within the Azure ecosystem to ensure stability and maintainability of critical healthcare systems.</p>,
             technologies: [
                 techList.csharpxl,
                 techList.dotnetxl,
@@ -877,7 +877,7 @@ export const journey = {
             role: "Intern Web Developer",
             company: "ISPGaya",
             date: "09/2020 - 06/2021",
-            description: <p className='text-xl mb-2 text-justify mb-1'>Developed an archive website to centralize and showcase publications and institutional news. Designed the front-end using HTML, CSS and JavaScript to ensure a responsive and visually appealing user experience. Built the back-end logic with PHP and used a MySQL database to efficiently store, retrieve and manage content, ensuring seamless data handling for the institution.</p>,
+            description: <p className='text-xl mb-2 text-justify mb-1'>Developed and delivered a redesigned research archive website, replacing a legacy platform with a modernized and maintainable web solution. Implemented backend and frontend functionality, including database integration, content management and responsive UI components.</p>,
             technologies: [
                 techList.htmlxl,
                 techList.cssxl,
