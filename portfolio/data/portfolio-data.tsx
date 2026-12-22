@@ -365,13 +365,13 @@ export const details = {
 }
 
 export const about = {
-    message: "Software developer working on distributed systems and real-time data streaming services.",
-    metadata: "Software developer working on distributed systems and real-time data streaming services.",
+    message: "Software Developer working on web solutions for small businesses",
+    metadata: "Software Developer working on web solutions for small businesses",
 }
 
 export const cv = {
     name: "CV",
-    url: "/resume-2026-02-11.pdf",
+    url: "/axel-soares-2026-12-22.pdf",
     target: "_blank",
     icon: "Download my CV",
 }
@@ -404,7 +404,7 @@ export const projects = {
         {
             name: 'GitHub Stats',
             id: 'github-stats',
-            date: 'Mar 2025 - now',
+            date: 'Mar 2025 - Aug 2026',
             shortDescription: 'Web application that provides comprehensive statistics and insights for GitHub users.',
             longDescription:
                 <>
@@ -783,10 +783,31 @@ export const skills = {
 export const journey = {
     list: [
         {
+            role: "Founder",
+            company: "HexaWeb",
+            date: "04/2026 - present",
+            description: <p className='text-xl mb-2 text-justify mb-1'>Founded a web development agency focused on providing small businesses their own place online.</p>,
+            technologies: [
+                techList.javaxl,
+                techList.htmlxl,
+                techList.cssxl,
+                techList.javascriptxl,
+                techList.springxl,
+                techList.typescriptxl,
+                techList.reactxl,
+                techList.tailwindxl,
+                techList.junitxl,
+                techList.postgresxl,
+                techList.vscodexl,
+                techList.gitxl,
+                techList.linuxxl,
+            ]
+        },
+        {
             role: "Backend Intern",
             company: "Blip - Flutter Entertainment",
-            date: "06/2025 - current",
-            description: <p className='text-xl mb-2 text-justify mb-1'>Developed distributed and performant new features and systems that handle real time data processing in various microservices.</p>,
+            date: "06/2025 - 03/2026",
+            description: <p className='text-xl mb-2 text-justify mb-1'>Developed and maintained backend services for distributed, event-driven systems following hexagonal architecture principles. Orchestrated and maintained asynchronous actor-based systems supporting distributed, high-throughput workflows. Contributed to automated testing, reliability improvements and collaborative agile delivery using modern development and CI/CD practices.</p>,
             technologies: [
                 techList.javaxl,
                 techList.scalaxl,
